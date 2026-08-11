@@ -1,0 +1,378 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "brand": "Zumi AI",
+    "tagline": "Every “Why?” is a new discovery"
+  },
+  "theme": {
+    "label": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "lang": {
+    "label": "Language",
+    "uz": "Oʻzbekcha",
+    "en": "English",
+    "ru": "Русский"
+  },
+  "nav": {
+    "howItWorks": "How it works",
+    "modules": "Modules",
+    "forParents": "For parents",
+    "faq": "FAQ",
+    "signIn": "Sign in",
+    "startFree": "Start free",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "openApp": "Open app"
+  },
+  "landing": {
+    "hero": {
+      "badge": "AI Discovery Platform for ages 3–7",
+      "titleBefore": "Every",
+      "titleHighlight": "“Why?”",
+      "titleAfter": "becomes a discovery",
+      "body": "Zumi does more than answer your child's question. It suggests an experiment, checks the result, reinforces it through play, and gives you insight into your child.",
+      "cta": "Start free",
+      "secondaryCta": "How it works",
+      "trustSafe": "Safe experiments",
+      "trustLanguage": "In their own language",
+      "trustParent": "Parent oversight",
+      "imageAlt": "A child and Zumi watching a bird in a tree",
+      "floatTitle": "That's an oak tree!",
+      "floatBody": "Why do its leaves turn yellow in autumn?"
+    },
+    "problem": {
+      "title": "Children hear the answer but never feel it",
+      "body": "Ages 3–7 are the most active learning years. A child asks hundreds of questions a day. But cartoons turn them into passive viewers, and general-purpose AI was never built for children.",
+      "items": [
+        "Quality STEM content in Uzbek is scarce",
+        "YouTube turns children into passive viewers",
+        "General-purpose AI isn't designed for kids",
+        "Parents don't always have the time or the answer"
+      ]
+    },
+    "steps": {
+      "badge": "How it works",
+      "title": "One question becomes a full learning experience",
+      "items": [
+        {
+          "title": "Asks a question",
+          "body": "“Why does ice float?”"
+        },
+        {
+          "title": "Zumi explains",
+          "body": "In simple, age-appropriate words"
+        },
+        {
+          "title": "Runs an experiment",
+          "body": "With things already at home"
+        },
+        {
+          "title": "Makes it stick",
+          "body": "Through games and badges"
+        }
+      ]
+    },
+    "modules": {
+      "badge": "Ecosystem",
+      "title": "Four modules, one continuous path",
+      "discover": {
+        "tagline": "Discover the world around you",
+        "body": "The child asks a question or points the camera at something. Zumi recognises the object, explains it in their words, and asks new questions back.",
+        "alt": "A phone camera recognising a tree"
+      },
+      "explore": {
+        "tagline": "Try it yourself",
+        "body": "Every lesson turns into a safe experiment at home. The child sends the result as a photo or a sentence, and Zumi checks it.",
+        "alt": "A girl watching ice in a glass"
+      },
+      "play": {
+        "tagline": "Turn knowledge into play",
+        "body": "After the lesson: a mini quiz, badges and levels. Knowledge is repeated while the child feels like they are playing.",
+        "alt": ""
+      },
+      "parent": {
+        "tagline": "Guidance for parents",
+        "body": "What your child was curious about, where they struggled — and a concrete suggestion for where to take them this weekend.",
+        "alt": "Parent dashboard on a tablet"
+      }
+    },
+    "parent": {
+      "badge": "For parents",
+      "title": "Not statistics — advice you can act on",
+      "body": "Zumi tracks which topics your child was drawn to, what they did well and where they struggled. At the end of the week it sends advice, not numbers.",
+      "quote": "“Your child showed strong interest in nature this week. They did very well on tasks about water and plants. Consider taking them to the botanical garden this weekend.”",
+      "imageAlt": "Parent dashboard: charts, badges and recommendations",
+      "trust": [
+        {
+          "title": "Safe for children",
+          "body": "Every experiment avoids fire, sharp objects and chemicals. Frightening topics are steered away from entirely."
+        },
+        {
+          "title": "Under parent oversight",
+          "body": "All activity is visible in the dashboard. Experiments include a separate note for adults."
+        },
+        {
+          "title": "In their own language",
+          "body": "STEM content in the child's own language — written for it from the start, not translated."
+        }
+      ]
+    },
+    "faq": {
+      "badge": "Frequently asked",
+      "title": "Questions?",
+      "items": [
+        {
+          "q": "How is Zumi different from a regular AI chatbot?",
+          "a": "A chatbot answers and stops. Zumi follows the answer with a home experiment, checks the result, reinforces it through a game, and remembers what the child is curious about."
+        },
+        {
+          "q": "What age is it for?",
+          "a": "Ages 3–7. Zumi adapts the complexity of its answer to the child's exact age — a 3-year-old and a 7-year-old get different explanations for the same question."
+        },
+        {
+          "q": "Are the experiments safe?",
+          "a": "Yes. Only materials found in almost any home: water, a glass, paper, a toy. Fire, knives, chemicals and electricity are completely off limits. Every experiment includes a note for the parent."
+        },
+        {
+          "q": "Won't my child spend more time on a screen?",
+          "a": "The opposite — Zumi's goal is to get the child away from the screen. Every lesson leads to a hands-on experiment: a glass, ice, a tree, the sky. The screen is only for starting and showing the result."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Start with one question today",
+      "body": "Create your child's profile and make the first discovery together. It takes a few minutes.",
+      "button": "Start free"
+    },
+    "footer": {
+      "tagline": "We turn every child's “Why?” into a real discovery.",
+      "product": "Product",
+      "company": "Company",
+      "parentPanel": "Parent dashboard",
+      "copyright": "{{year}} Zumi AI · AI Discovery Platform for ages 3–7",
+      "account": "Account",
+      "privacy": "Privacy",
+      "terms": "Terms of use",
+      "rights": "All rights reserved.",
+      "platformBadge": "AI Discovery Platform",
+      "blurb": "AI Discovery Platform for ages 3–7",
+      "signUp": "Sign up",
+      "footerTagline": "An AI platform that turns every child's “Why?” into a real discovery."
+    }
+  },
+  "auth": {
+    "backHome": "Home",
+    "name": "Your name",
+    "namePlaceholder": "Otabek Karimov",
+    "email": "Email",
+    "password": "Password",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "signIn": "Sign in",
+    "signUp": "Create account",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "signUpLink": "Sign up",
+    "signInLink": "Sign in",
+    "errors": {
+      "emailRequired": "Enter your email",
+      "emailInvalid": "That email doesn't look right",
+      "passwordRequired": "Enter your password",
+      "passwordShort": "Password must be at least 8 characters",
+      "nameShort": "Enter your name",
+      "unexpected": "Something went wrong. Please try again."
+    },
+    "welcome": "Welcome back",
+    "createAccount": "Create an account",
+    "welcomeSub": "Sign in to continue",
+    "createSub": "Get started in seconds",
+    "heroLine1": "Every",
+    "heroLine2": "“Why?”",
+    "heroLine3": "is a new discovery",
+    "heroBody": "Grow your child's curiosity with AI and turn learning into an adventure worth having.",
+    "features": [
+      {
+        "title": "AI companion",
+        "body": "Answers and explanations tuned to children."
+      },
+      {
+        "title": "Interactive learning",
+        "body": "Every question turns into an experiment."
+      },
+      {
+        "title": "Parent oversight",
+        "body": "A safe, supervised environment."
+      }
+    ],
+    "tabLogin": "Sign in",
+    "tabRegister": "Sign up",
+    "passwordHint": "At least 8 characters",
+    "emailPlaceholder": "you@example.com",
+    "registerCta": "Create account",
+    "loginCta": "Sign in"
+  },
+  "setup": {
+    "title": "Your child",
+    "subtitle": "Zumi adapts its answers to their age",
+    "name": "Name",
+    "namePlaceholder": "Ali",
+    "birthDate": "Date of birth",
+    "pickDate": "Pick a date",
+    "birthHint": "A 3-year-old and a 7-year-old get different explanations for the same question.",
+    "gender": "Gender",
+    "optional": "(optional)",
+    "boy": "Boy",
+    "girl": "Girl",
+    "submit": "Let's start!",
+    "errors": {
+      "nameShort": "Enter your child's name",
+      "dateRequired": "Pick a date of birth",
+      "dateFuture": "The date can't be in the future",
+      "saveFailed": "Couldn't save"
+    }
+  },
+  "kid": {
+    "greeting": "Hi, {{name}}!",
+    "friend": "friend",
+    "level": "Level {{count}}",
+    "xp": "{{count}} XP",
+    "streak": "{{count}} days",
+    "parentPanel": "Parent dashboard",
+    "demoBanner": "Demo mode — content is coming from a fixed sample",
+    "tabs": {
+      "discover": "Discover",
+      "explore": "Explore",
+      "play": "Play",
+      "awards": "Awards"
+    }
+  },
+  "discover": {
+    "prompt": "What do you want to know today? Ask me, or take a photo of something!",
+    "placeholder": "For example: why is snow white?",
+    "questionLabel": "Write your question",
+    "takePhoto": "Take a photo",
+    "otherPhoto": "Another photo",
+    "ask": "Ask",
+    "orAsk": "Or ask one of these:",
+    "removeImage": "Remove photo",
+    "selectedImage": "Selected photo",
+    "suggestions": [
+      "Why does ice float in water?",
+      "Why is the sky blue?",
+      "What do trees eat?",
+      "Why can we see the Moon at night?"
+    ],
+    "aiUnavailable": "Zumi couldn't answer right now. Ask a grown-up to check.",
+    "genericError": "Something went wrong",
+    "imageError": "Couldn't open the image"
+  },
+  "thinking": {
+    "didYouKnow": "Did you know?",
+    "facts": [
+      "Bees talk to each other by dancing.",
+      "The elephant is the only animal that can't jump.",
+      "Footprints on the Moon last a million years — there is no wind there.",
+      "Your heart beats about 100,000 times a day.",
+      "Butterflies taste with their feet.",
+      "An octopus has three hearts.",
+      "Every zebra's stripes are different — like fingerprints.",
+      "Even a huge cloud is made of tiny drops of water.",
+      "A kangaroo cannot walk backwards.",
+      "Millions of tiny creatures live in a single drop of water.",
+      "Dolphins keep half their brain awake while they sleep.",
+      "Earth travels around the Sun at 30 kilometres per second."
+    ]
+  },
+  "lesson": {
+    "funFacts": "Fun facts",
+    "tryIt": "Let me try it",
+    "playIt": "Let me play",
+    "whatElse": "What else do you want to know?",
+    "notPrepared": "No lesson was prepared for this discovery."
+  },
+  "picker": {
+    "exploreTitle": "Let's experiment",
+    "playTitle": "Let's play",
+    "which": "Which discovery?",
+    "tryVerb": "Try it",
+    "playVerb": "Play",
+    "emptyExplore": "Ask me about something first — then I'll prepare an experiment for you!",
+    "emptyPlay": "Ask me about something first — then I'll prepare a game for you!",
+    "askQuestion": "Ask a question"
+  },
+  "experiment": {
+    "whatYouNeed": "What you need",
+    "minutes": "{{count}} minutes",
+    "forParents": "For parents",
+    "steps": "Steps",
+    "whatDidYouSee": "What did you see?",
+    "answerPlaceholder": "For example: the ice stayed on top of the water",
+    "answerLabel": "Tell me what you saw",
+    "photo": "Photo",
+    "submit": "Send",
+    "checking": "Checking...",
+    "hint": "Write it down or send a photo",
+    "greatJob": "Great job!",
+    "goodTry": "Nice try!",
+    "points": "{{count}} points",
+    "viewAgain": "See the experiment again",
+    "proofAlt": "Result photo",
+    "notPrepared": "The experiment wasn't prepared — the AI service may be unavailable.",
+    "submitFailed": "Couldn't send"
+  },
+  "quiz": {
+    "progress": "Question {{current}} / {{total}}",
+    "options": "Answer options",
+    "next": "Next",
+    "finish": "Finish",
+    "correctCount": "{{correct}} / {{total}} correct!",
+    "xpEarned": "+{{count}} XP",
+    "newQuestion": "Ask a new question",
+    "notPrepared": "The game wasn't prepared — the AI service may be unavailable.",
+    "submitFailed": "Couldn't send the result"
+  },
+  "awards": {
+    "title": "Your awards",
+    "level": "Level {{count}}",
+    "toNextLevel": "{{count}} XP to the next level",
+    "topTopics": "Your favourite topics",
+    "stats": {
+      "discoveries": "Discoveries",
+      "experiments": "Experiments",
+      "games": "Games",
+      "streak": "Day streak"
+    }
+  },
+  "parent": {
+    "title": "Parent dashboard",
+    "childMode": "Child mode",
+    "signOut": "Sign out",
+    "addChildFirst": "Add a child profile first.",
+    "demoTitle": "Demo mode is on",
+    "demoBody": "Discoveries, experiments and games come from a fixed sample. For real AI, set VITE_MOCK_AI to false.",
+    "overview": "Overview",
+    "interests": "Interests",
+    "recentQuestions": "Recent questions",
+    "weeklyReports": "Weekly reports",
+    "newReport": "New report",
+    "generating": "Generating...",
+    "noReports": "No reports yet. “New report” prepares an AI analysis.",
+    "strengths": "Strengths",
+    "recommendations": "Recommendations",
+    "reportFailed": "Report not generated: the AI service didn't respond. Check ANTHROPIC_API_KEY and your account balance.",
+    "loadFailed": "Couldn't load",
+    "stats": {
+      "discoveries": "Discoveries",
+      "experiments": "Completed experiments",
+      "games": "Games played",
+      "streak": "Day streak"
+    },
+    "contentLanguage": "What language Zumi speaks",
+    "contentLanguageHint": "Explanations, experiments and games the child sees will be in this language.",
+    "languageSaved": "Language changed",
+    "languageFailed": "Could not change the language"
+  }
+}

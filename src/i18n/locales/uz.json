@@ -1,0 +1,378 @@
+{
+  "common": {
+    "loading": "Yuklanmoqda...",
+    "brand": "Zumi AI",
+    "tagline": "Har bir “Nega?” — yangi kashfiyot"
+  },
+  "theme": {
+    "label": "Mavzu",
+    "light": "Yorugʻ",
+    "dark": "Qorongʻi",
+    "system": "Tizim boʻyicha"
+  },
+  "lang": {
+    "label": "Til",
+    "uz": "Oʻzbekcha",
+    "en": "English",
+    "ru": "Русский"
+  },
+  "nav": {
+    "howItWorks": "Qanday ishlaydi",
+    "modules": "Modullar",
+    "forParents": "Ota-onalarga",
+    "faq": "Savollar",
+    "signIn": "Kirish",
+    "startFree": "Bepul boshlash",
+    "openMenu": "Menyuni ochish",
+    "closeMenu": "Menyuni yopish",
+    "openApp": "Ilovaga oʻtish"
+  },
+  "landing": {
+    "hero": {
+      "badge": "3–7 yosh uchun AI Discovery Platform",
+      "titleBefore": "Har bir",
+      "titleHighlight": "“Nega?”",
+      "titleAfter": "kashfiyotga aylanadi",
+      "body": "Zumi — bolangizning savoliga javob beribgina qolmaydi. U tajriba taklif qiladi, natijani tekshiradi, oʻyin orqali mustahkamlaydi va sizga farzandingiz haqida tavsiya beradi.",
+      "cta": "Bepul boshlash",
+      "secondaryCta": "Qanday ishlaydi?",
+      "trustSafe": "Xavfsiz tajribalar",
+      "trustLanguage": "Oʻzbek tilida",
+      "trustParent": "Ota-ona nazorati",
+      "imageAlt": "Bola va Zumi daraxtdagi qushni kuzatmoqda",
+      "floatTitle": "Bu eman daraxti!",
+      "floatBody": "Barglari nega kuzda sargʻayadi?"
+    },
+    "problem": {
+      "title": "Bola javobni eshitadi, lekin his qilmaydi",
+      "body": "3–7 yosh — eng faol oʻrganish davri. Bola kuniga yuzlab savol beradi. Ammo multfilm uni passiv tomoshabinga aylantiradi, umumiy AI esa bolalar uchun moʻljallanmagan.",
+      "items": [
+        "Oʻzbek tilida sifatli STEM kontenti juda kam",
+        "YouTube bolani passiv tomoshabinga aylantiradi",
+        "Umumiy AI bolalar uchun ishlab chiqilmagan",
+        "Ota-onada har doim vaqt yoki bilim boʻlavermaydi"
+      ]
+    },
+    "steps": {
+      "badge": "Qanday ishlaydi",
+      "title": "Bitta savoldan toʻliq oʻquv tajribasi",
+      "items": [
+        {
+          "title": "Savol beradi",
+          "body": "“Nega muz suvda suzadi?”"
+        },
+        {
+          "title": "Zumi tushuntiradi",
+          "body": "Yoshiga mos, sodda tilda"
+        },
+        {
+          "title": "Tajriba qiladi",
+          "body": "Uydagi narsalar bilan"
+        },
+        {
+          "title": "Mustahkamlaydi",
+          "body": "Oʻyin va nishonlar orqali"
+        }
+      ]
+    },
+    "modules": {
+      "badge": "Ekotizim",
+      "title": "Toʻrtta modul, bitta uzluksiz yoʻl",
+      "discover": {
+        "tagline": "Atrofingdagi dunyoni kashf qil",
+        "body": "Bola savol beradi yoki kamerani biror narsaga qaratadi. Zumi obyektni tanib, uni bola tilida tushuntiradi va yangi savollar beradi.",
+        "alt": "Telefon kamerasi daraxtni tanib olmoqda"
+      },
+      "explore": {
+        "tagline": "Oʻzing sinab koʻr",
+        "body": "Har bir darsdan uy sharoitidagi xavfsiz tajriba tugʻiladi. Bola natijani rasm yoki soʻz bilan yuboradi, Zumi tekshiradi.",
+        "alt": "Qiz bola stakandagi muzni kuzatmoqda"
+      },
+      "play": {
+        "tagline": "Bilimni oʻyinga aylantir",
+        "body": "Darsdan keyin mini-viktorina, nishonlar va daraja. Bilim takrorlanadi, bola esa oʻynayotganday his qiladi.",
+        "alt": ""
+      },
+      "parent": {
+        "tagline": "Ota-onaga tavsiyalar",
+        "body": "Farzandingiz nimaga qiziqdi, nimada qiynaldi — va dam olish kuni qayerga borish foydali boʻlishi haqida aniq tavsiyalar.",
+        "alt": "Planshetda ota-ona paneli"
+      }
+    },
+    "parent": {
+      "badge": "Ota-onalarga",
+      "title": "Statistika emas — tushunarli tavsiya",
+      "body": "Zumi farzandingiz qaysi mavzuga qiziqqanini, nimani yaxshi bajarganini va nimada qiynalganini kuzatadi. Hafta oxirida esa raqamlar emas, aniq maslahat yuboradi.",
+      "quote": "“Farzandingiz bu hafta tabiat mavzusiga katta qiziqish bildirdi. Suv va oʻsimliklar boʻyicha topshiriqlarni juda yaxshi bajardi. Dam olish kuni botanika bogʻiga olib borishingiz tavsiya etiladi.”",
+      "imageAlt": "Ota-ona paneli: grafiklar, nishonlar va tavsiyalar",
+      "trust": [
+        {
+          "title": "Bolalar uchun xavfsiz",
+          "body": "Har bir tajriba olov, oʻtkir va kimyoviy moddalarsiz. Qoʻrqinchli mavzular butunlay chetlab oʻtiladi."
+        },
+        {
+          "title": "Ota-ona nazoratida",
+          "body": "Barcha faoliyat panelda koʻrinadi. Tajribalarda kattalar uchun alohida eslatma boʻladi."
+        },
+        {
+          "title": "Ona tilida",
+          "body": "STEM kontenti bolaning ona tilida — tarjima emas, boshidan oʻylab tuzilgan."
+        }
+      ]
+    },
+    "faq": {
+      "badge": "Koʻp beriladigan savollar",
+      "title": "Savollaringiz bormi?",
+      "items": [
+        {
+          "q": "Zumi oddiy AI chatbotdan nimasi bilan farq qiladi?",
+          "a": "Chatbot savolga javob berib toʻxtaydi. Zumi javobdan keyin uy tajribasi taklif qiladi, natijani tekshiradi, oʻyin orqali mustahkamlaydi va bolaning qiziqishlarini eslab qoladi."
+        },
+        {
+          "q": "Qaysi yosh uchun moʻljallangan?",
+          "a": "3–7 yosh. Zumi javob murakkabligini bolaning aniq yoshiga qarab moslashtiradi — 3 yoshlik va 7 yoshlik bir xil savolga boshqacha tushuntirish oladi."
+        },
+        {
+          "q": "Tajribalar xavfsizmi?",
+          "a": "Ha. Faqat deyarli har uyda bor materiallar ishlatiladi: suv, stakan, qogʻoz, oʻyinchoq. Olov, pichoq, kimyo va elektr butunlay taqiqlangan. Har bir tajribada ota-onaga alohida eslatma boʻladi."
+        },
+        {
+          "q": "Bolam ekranga koʻp vaqt sarflamaydimi?",
+          "a": "Aksincha — Zumining maqsadi bolani ekrandan uzoqlashtirish. Har bir dars uy tajribasiga olib chiqadi: stakan, muz, daraxt, osmon. Ekran faqat boshlash va natijani koʻrsatish uchun."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Bugun bitta savoldan boshlang",
+      "body": "Farzandingiz profilini yarating va birinchi kashfiyotni birga qiling. Bir necha daqiqada.",
+      "button": "Bepul boshlash"
+    },
+    "footer": {
+      "tagline": "Har bir bolaning “Nega?” savolini haqiqiy kashfiyotga aylantiramiz.",
+      "product": "Mahsulot",
+      "company": "Kompaniya",
+      "parentPanel": "Ota-ona paneli",
+      "copyright": "{{year}} Zumi AI · 3–7 yoshli bolalar uchun AI Discovery Platform",
+      "account": "Hisob",
+      "privacy": "Maxfiylik",
+      "terms": "Foydalanish shartlari",
+      "rights": "Barcha huquqlar himoyalangan.",
+      "platformBadge": "AI Discovery Platform",
+      "blurb": "3–7 yoshli bolalar uchun AI Discovery Platform",
+      "signUp": "Roʻyxatdan oʻtish",
+      "footerTagline": "Har bir bolaning “Nega?” savolini haqiqiy kashfiyotga aylantiradigan sunʼiy intellekt platformasi."
+    }
+  },
+  "auth": {
+    "backHome": "Bosh sahifa",
+    "name": "Ismingiz",
+    "namePlaceholder": "Otabek Karimov",
+    "email": "Email",
+    "password": "Parol",
+    "showPassword": "Parolni koʻrsatish",
+    "hidePassword": "Parolni yashirish",
+    "signIn": "Kirish",
+    "signUp": "Roʻyxatdan oʻtish",
+    "noAccount": "Hisobingiz yoʻqmi?",
+    "hasAccount": "Hisobingiz bormi?",
+    "signUpLink": "Roʻyxatdan oʻting",
+    "signInLink": "Kiring",
+    "errors": {
+      "emailRequired": "Email kiriting",
+      "emailInvalid": "Email formati notoʻgʻri",
+      "passwordRequired": "Parol kiriting",
+      "passwordShort": "Parol kamida 8 ta belgidan iborat boʻlsin",
+      "nameShort": "Ismingizni kiriting",
+      "unexpected": "Kutilmagan xato. Qayta urinib koʻring."
+    },
+    "welcome": "Xush kelibsiz",
+    "createAccount": "Hisob yarating",
+    "welcomeSub": "Davom etish uchun tizimga kiring",
+    "createSub": "Bir necha soniyada boshlang",
+    "heroLine1": "Har bir",
+    "heroLine2": "“Nega?”",
+    "heroLine3": "yangi kashfiyot",
+    "heroBody": "Sunʼiy intellekt yordamida bolalarning qiziqishini rivojlantiring va bilim olishni qiziqarli sarguzashtga aylantiring.",
+    "features": [
+      {
+        "title": "AI yordamchi",
+        "body": "Bolalarga moslashtirilgan javoblar va tushuntirishlar."
+      },
+      {
+        "title": "Interaktiv oʻrganish",
+        "body": "Har bir savol yangi tajribaga aylanadi."
+      },
+      {
+        "title": "Ota-onalar nazorati",
+        "body": "Xavfsiz va nazorat qilinadigan muhit."
+      }
+    ],
+    "tabLogin": "Kirish",
+    "tabRegister": "Roʻyxatdan oʻtish",
+    "passwordHint": "Kamida 8 ta belgi",
+    "emailPlaceholder": "siz@example.com",
+    "registerCta": "Hisob yaratish",
+    "loginCta": "Kirish"
+  },
+  "setup": {
+    "title": "Farzandingiz",
+    "subtitle": "Zumi javobini yoshga qarab moslashtiradi",
+    "name": "Ismi",
+    "namePlaceholder": "Ali",
+    "birthDate": "Tugʻilgan sanasi",
+    "pickDate": "Sanani tanlang",
+    "birthHint": "3 yoshlik va 7 yoshlik bir xil savolga boshqacha tushuntirish oladi.",
+    "gender": "Jinsi",
+    "optional": "(ixtiyoriy)",
+    "boy": "Oʻgʻil bola",
+    "girl": "Qiz bola",
+    "submit": "Boshladik!",
+    "errors": {
+      "nameShort": "Farzandingiz ismini kiriting",
+      "dateRequired": "Tugʻilgan sanani tanlang",
+      "dateFuture": "Sana kelajakda boʻlishi mumkin emas",
+      "saveFailed": "Saqlab boʻlmadi"
+    }
+  },
+  "kid": {
+    "greeting": "Salom, {{name}}!",
+    "friend": "doʻstim",
+    "level": "{{count}}-daraja",
+    "xp": "{{count}} XP",
+    "streak": "{{count}} kun",
+    "parentPanel": "Ota-ona paneli",
+    "demoBanner": "Demo rejim — kontent tayyor namunadan olinmoqda",
+    "tabs": {
+      "discover": "Kashfiyot",
+      "explore": "Tajriba",
+      "play": "Oʻyin",
+      "awards": "Yutuqlar"
+    }
+  },
+  "discover": {
+    "prompt": "Bugun nimani bilmoqchisan? Soʻra yoki biror narsani suratga ol!",
+    "placeholder": "Masalan: nega qor oq?",
+    "questionLabel": "Savolingni yoz",
+    "takePhoto": "Suratga olish",
+    "otherPhoto": "Boshqa rasm",
+    "ask": "Soʻrash",
+    "orAsk": "Yoki shulardan birini soʻra:",
+    "removeImage": "Rasmni olib tashlash",
+    "selectedImage": "Tanlangan rasm",
+    "suggestions": [
+      "Nega muz suvda suzadi?",
+      "Osmon nega koʻk?",
+      "Daraxtlar nima yeydi?",
+      "Nega tunda Oy koʻrinadi?"
+    ],
+    "aiUnavailable": "Zumi hozir javob bera olmadi. Ota-onadan tekshirishni soʻra.",
+    "genericError": "Xato yuz berdi",
+    "imageError": "Rasm ochilmadi"
+  },
+  "thinking": {
+    "didYouKnow": "Bilasanmi?",
+    "facts": [
+      "Asalarilar bir-biriga raqsga tushib gapiradi.",
+      "Fil — sakray olmaydigan yagona hayvon.",
+      "Oydagi izlar million yil turadi, chunki u yerda shamol yoʻq.",
+      "Sening yuraging bir kunda 100 000 marta uradi.",
+      "Kapalaklar taʼmni oyoqlari bilan biladi.",
+      "Ohtapotning uchta yuragi bor.",
+      "Zebra chiziqlari har birida boshqacha — xuddi barmoq izidek.",
+      "Bulut juda katta boʻlsa ham, u mayda suv tomchilaridan iborat.",
+      "Kenguru orqasiga yura olmaydi.",
+      "Bir tomchi suvda millionlab mayda jonzot yashaydi.",
+      "Delfinlar uxlayotganda miyasining yarmi uygʻoq turadi.",
+      "Yer sekundiga 30 kilometr tezlikda Quyosh atrofida uchadi."
+    ]
+  },
+  "lesson": {
+    "funFacts": "Qiziqarli faktlar",
+    "tryIt": "Sinab koʻraman",
+    "playIt": "Oʻynayman",
+    "whatElse": "Yana nimani bilmoqchisan?",
+    "notPrepared": "Bu kashfiyot uchun dars tayyorlanmagan."
+  },
+  "picker": {
+    "exploreTitle": "Tajriba qilamiz",
+    "playTitle": "Oʻyin oʻynaymiz",
+    "which": "Qaysi kashfiyoting boʻyicha?",
+    "tryVerb": "Sinab koʻrish",
+    "playVerb": "Oʻynash",
+    "emptyExplore": "Avval biror narsa haqida soʻra — keyin men senga tajriba tayyorlayman!",
+    "emptyPlay": "Avval biror narsa haqida soʻra — keyin men senga oʻyin tayyorlayman!",
+    "askQuestion": "Savol berish"
+  },
+  "experiment": {
+    "whatYouNeed": "Nima kerak",
+    "minutes": "{{count}} daqiqa",
+    "forParents": "Ota-onaga",
+    "steps": "Qadamlar",
+    "whatDidYouSee": "Nima koʻrding?",
+    "answerPlaceholder": "Masalan: muz suv ustida qoldi",
+    "answerLabel": "Nima koʻrganingni ayt",
+    "photo": "Rasm",
+    "submit": "Yuborish",
+    "checking": "Tekshirilmoqda...",
+    "hint": "Yozib ber yoki rasm yubor",
+    "greatJob": "Zoʻr ish!",
+    "goodTry": "Yaxshi urinish!",
+    "points": "{{count}} ball",
+    "viewAgain": "Tajribani yana koʻrish",
+    "proofAlt": "Natija rasmi",
+    "notPrepared": "Tajriba tayyorlanmadi — AI xizmati ulanmagan boʻlishi mumkin.",
+    "submitFailed": "Yuborilmadi"
+  },
+  "quiz": {
+    "progress": "Savol {{current}} / {{total}}",
+    "options": "Javob variantlari",
+    "next": "Keyingisi",
+    "finish": "Tugatish",
+    "correctCount": "{{correct}} / {{total}} toʻgʻri!",
+    "xpEarned": "+{{count}} XP",
+    "newQuestion": "Yangi savol soʻrash",
+    "notPrepared": "Oʻyin tayyorlanmadi — AI xizmati ulanmagan boʻlishi mumkin.",
+    "submitFailed": "Natija yuborilmadi"
+  },
+  "awards": {
+    "title": "Sening yutuqlaring",
+    "level": "{{count}}-daraja",
+    "toNextLevel": "Keyingi darajagacha {{count}} XP",
+    "topTopics": "Eng yoqqan mavzularing",
+    "stats": {
+      "discoveries": "Kashfiyot",
+      "experiments": "Tajriba",
+      "games": "Oʻyin",
+      "streak": "Kun ketma-ket"
+    }
+  },
+  "parent": {
+    "title": "Ota-ona paneli",
+    "childMode": "Bola rejimi",
+    "signOut": "Chiqish",
+    "addChildFirst": "Avval farzand profilini qoʻshing.",
+    "demoTitle": "Demo rejim yoqilgan",
+    "demoBody": "Kashfiyot, tajriba va oʻyin tayyor namunadan olinmoqda. Haqiqiy AI uchun VITE_MOCK_AI ni false qiling.",
+    "overview": "Umumiy holat",
+    "interests": "Qiziqishlar",
+    "recentQuestions": "Soʻnggi savollar",
+    "weeklyReports": "Haftalik hisobotlar",
+    "newReport": "Yangi hisobot",
+    "generating": "Yaratilmoqda...",
+    "noReports": "Hali hisobot yoʻq. “Yangi hisobot” tugmasi AI orqali tahlil tayyorlaydi.",
+    "strengths": "Kuchli tomonlari",
+    "recommendations": "Tavsiyalar",
+    "reportFailed": "Hisobot yaratilmadi: AI xizmati javob bermadi. ANTHROPIC_API_KEY va hisob balansini tekshiring.",
+    "loadFailed": "Yuklab boʻlmadi",
+    "stats": {
+      "discoveries": "Kashfiyotlar",
+      "experiments": "Bajarilgan tajribalar",
+      "games": "Oʻynalgan oʻyinlar",
+      "streak": "Ketma-ket kunlar"
+    },
+    "contentLanguage": "Zumi qaysi tilda gapiradi",
+    "contentLanguageHint": "Bola koʻradigan tushuntirish, tajriba va oʻyin shu tilda boʻladi.",
+    "languageSaved": "Til oʻzgartirildi",
+    "languageFailed": "Tilni oʻzgartirib boʻlmadi"
+  }
+}

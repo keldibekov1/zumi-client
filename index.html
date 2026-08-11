@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <title>Zumi AI — Har bir "Nega?" kashfiyotga aylanadi</title>
+    <meta
+      name="description"
+      content="Zumi AI — 3–7 yoshli bolalar uchun sun'iy intellekt asosidagi interaktiv ta'lim platformasi. Savol, tushuntirish, uy tajribasi va o'yin — bitta oqimda."
+    />
+
+    <!-- Manzil satri rangi mobil brauzerlarda mavzuga mos bo'lsin -->
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#fef8f0" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#101a2b" />
+
+    <meta property="og:title" content="Zumi AI — Har bir &quot;Nega?&quot; kashfiyotga aylanadi" />
+    <meta
+      property="og:description"
+      content="3–7 yoshli bolalar uchun AI Discovery Platform: kashfiyot, uy tajribasi, o'yin va ota-ona paneli."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="uz_UZ" />
+
+    <!-- Nunito — yumaloq va do'stona; brend shrifti -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <!--
+      Temani React yuklanguncha qo'llaymiz. Aks holda sahifa avval yorug'
+      ko'rinib, keyin qorong'iga sakraydi (FOUC).
+    -->
+    <script>
+      ;(function () {
+        try {
+          var stored = localStorage.getItem('zumi.theme')
+          var dark =
+            stored === 'dark' ||
+            ((!stored || stored === 'system') &&
+              window.matchMedia('(prefers-color-scheme: dark)').matches)
+          var root = document.documentElement
+          root.classList.add(dark ? 'dark' : 'light')
+          root.style.colorScheme = dark ? 'dark' : 'light'
+
+          var lang = localStorage.getItem('zumi.lang')
+          if (lang) root.lang = lang
+        } catch (e) {
+          /* localStorage yopiq bo'lsa — sukut bo'yicha yorug' */
+        }
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

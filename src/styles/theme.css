@@ -1,0 +1,305 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+/* ============================================================
+   ZUMI DIZAYN TIZIMI
+
+   Yo'nalish: iliq, xavfsiz, qiziquvchan — raqamli o'yin maydoni.
+   Bolaga yumshoq va yaqin, ota-onaga zamonaviy va ishonchli.
+
+   Kontrast: matn uchun ishlatiladigan har bir juftlik WCAG AA
+   (4.5:1) dan o'tadi. Shuning uchun "yumshoq" ranglarning ikki
+   darajasi bor: `-soft` (fon uchun) va asosiy (matn/tugma uchun).
+   ============================================================ */
+
+:root {
+  /* --- Asos --- */
+  --background: #fef8f0; /* iliq krem — ko'zni charchatmaydi */
+  --foreground: #16233a; /* chuqur navy — asosiy matn */
+
+  --card: #ffffff;
+  --card-foreground: #16233a;
+  --popover: #ffffff;
+  --popover-foreground: #16233a;
+
+  /* --- Primary: yumshoq osmon ko'ki (kashfiyot, ong) --- */
+  --primary: #1b72ae; /* oq matn bilan 5.17:1 */
+  --primary-foreground: #ffffff;
+  --primary-soft: #e3f1fb; /* fon/tint uchun */
+
+  /* --- Secondary: shaftoli/marjon (iliqlik, o'yin, rag'bat) --- */
+  --secondary: #f2795a;
+  --secondary-foreground: #16233a; /* marjonda navy matn — 5.73:1 */
+  --secondary-soft: #ffeee8;
+
+  /* --- Muted --- */
+  --muted: #f6efe6;
+  --muted-foreground: #5d6b82;
+
+  /* --- Accent: o'yin va ajratib ko'rsatish --- */
+  --accent: #f6efe6;
+  --accent-foreground: #16233a;
+
+  /* --- Semantik holatlar --- */
+  --success: #1f9d6b; /* yalpiz — bajarildi, mukofot */
+  --success-foreground: #ffffff;
+  --success-soft: #e2f7ee;
+
+  --warning: #f5c33b; /* quyosh — diqqat, ota-ona eslatmasi */
+  --warning-foreground: #16233a;
+  --warning-soft: #fff6de;
+
+  --destructive: #c63b3b;
+  --destructive-foreground: #ffffff;
+  --destructive-soft: #fdeaea;
+
+  /* --- O'yin bo'limlari uchun ranglar --- */
+  --play: #7c5cd6; /* siyohrang — o'yin */
+  --play-foreground: #ffffff;
+  --play-soft: #efe9fc;
+
+  /**
+   * Brend yuzasi — katta gradient bloklar uchun (login paneli, CTA, asosiy tugma).
+   *
+   * Nima uchun alohida: `--primary` va `--play` bu matn/urgʻu ranglari.
+   * Qorongʻi rejimda ular ochiq rangga aylanadi — matn uchun toʻgʻri, lekin
+   * fon sifatida quyuq sahifada koʻzni qamashtiradigan pastel plita chiqadi.
+   * Bu tokenlar esa ikkala rejimda ham FON boʻlib qoladi.
+   *
+   * Ranglar logotipdan: osmon koʻki -> yumshoq siyohrang.
+   */
+  --brand-start: #2a78b8; /* oq matn bilan 4.69:1 */
+  --brand-end: #6250be; /* oq matn bilan 6.16:1 */
+  --brand-foreground: #ffffff;
+
+  /* --- Chiziq va fokus --- */
+  --border: #ecdfd0;
+  --input: #e3d7c8;
+  --ring: #1b72ae;
+
+  /* Bolalar ekranlari uchun yumaloqroq */
+  --radius: 1rem;
+}
+
+/**
+ * Dark rejim ikki yo'l bilan yoqiladi:
+ *   1. `<html class="dark">` — foydalanuvchi qo'lda tanlaganda
+ *   2. tizim sozlamasi (`prefers-color-scheme: dark`) — sukut bo'yicha
+ *
+ * Ikkinchisisiz dark palitra hech qachon ishlamas edi.
+ */
+.dark {
+  --background: #101a2b;
+  --foreground: #eaf1f8;
+
+  --card: #17233a;
+  --card-foreground: #eaf1f8;
+  --popover: #17233a;
+  --popover-foreground: #eaf1f8;
+
+  --primary: #58b0ee;
+  --primary-foreground: #0b1522; /* och ko'kda quyuq matn */
+  --primary-soft: #16304a;
+
+  --secondary: #ff9a78;
+  --secondary-foreground: #221009;
+  --secondary-soft: #3a2119;
+
+  --muted: #1d2b45;
+  --muted-foreground: #9fb0c6;
+
+  --accent: #1d2b45;
+  --accent-foreground: #eaf1f8;
+
+  --success: #5fd9af;
+  --success-foreground: #06251a;
+  --success-soft: #123528;
+
+  --warning: #ffd466;
+  --warning-foreground: #241b00;
+  --warning-soft: #3a2f10;
+
+  --destructive: #ff7b7b;
+  --destructive-foreground: #2a0b0b;
+  --destructive-soft: #3a1616;
+
+  --play: #a68cf0;
+  --play-foreground: #150a2e;
+  --play-soft: #241a3f;
+
+  /* Quyuq, toʻyingan variant: sahifadan ajralib turadi, lekin koʻzni urmaydi */
+  --brand-start: #1b5486; /* oq matn bilan 7.90:1 */
+  --brand-end: #453495; /* oq matn bilan 9.64:1 */
+  --brand-foreground: #ffffff;
+
+  --border: #26344e;
+  --input: #2c3b57;
+  --ring: #58b0ee;
+}
+
+
+/* Tizim sozlamasi dark bo'lsa — `.light` bilan bekor qilish mumkin */
+@media (prefers-color-scheme: dark) {
+  :root:not(.light) {
+    --background: #101a2b;
+    --foreground: #eaf1f8;
+
+    --card: #17233a;
+    --card-foreground: #eaf1f8;
+    --popover: #17233a;
+    --popover-foreground: #eaf1f8;
+
+    --primary: #58b0ee;
+    --primary-foreground: #0b1522; /* och ko'kda quyuq matn */
+    --primary-soft: #16304a;
+
+    --secondary: #ff9a78;
+    --secondary-foreground: #221009;
+    --secondary-soft: #3a2119;
+
+    --muted: #1d2b45;
+    --muted-foreground: #9fb0c6;
+
+    --accent: #1d2b45;
+    --accent-foreground: #eaf1f8;
+
+    --success: #5fd9af;
+    --success-foreground: #06251a;
+    --success-soft: #123528;
+
+    --warning: #ffd466;
+    --warning-foreground: #241b00;
+    --warning-soft: #3a2f10;
+
+    --destructive: #ff7b7b;
+    --destructive-foreground: #2a0b0b;
+    --destructive-soft: #3a1616;
+
+    --play: #a68cf0;
+    --play-foreground: #150a2e;
+    --play-soft: #241a3f;
+
+    --brand-start: #1b5486;
+    --brand-end: #453495;
+    --brand-foreground: #ffffff;
+
+    --border: #26344e;
+    --input: #2c3b57;
+    --ring: #58b0ee;
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-soft: var(--primary-soft);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary-soft: var(--secondary-soft);
+
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-success-soft: var(--success-soft);
+
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-warning-soft: var(--warning-soft);
+
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-destructive-soft: var(--destructive-soft);
+
+  --color-play: var(--play);
+  --color-play-foreground: var(--play-foreground);
+  --color-play-soft: var(--play-soft);
+
+  --color-brand-start: var(--brand-start);
+  --color-brand-end: var(--brand-end);
+  --color-brand-foreground: var(--brand-foreground);
+
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --radius-sm: calc(var(--radius) - 8px);
+  --radius-md: calc(var(--radius) - 4px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 8px);
+  --radius-2xl: calc(var(--radius) + 16px);
+
+  --font-sans: 'Nunito', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    /* Bolalar tez-tez ikki marta bosadi — tasodifiy zoom bo'lmasin */
+    touch-action: manipulation;
+  }
+
+  /* Fokus halqasi klaviatura bilan yurganda ko'rinadi */
+  :focus-visible {
+    @apply outline-ring outline-2 outline-offset-2;
+  }
+}
+
+@layer utilities {
+  /* Zumi sekin tebranadi — kutish ekranlarida jonlilik beradi */
+  @keyframes zumi-bob {
+    0%,
+    100% {
+      transform: translateY(0) rotate(-3deg);
+    }
+    50% {
+      transform: translateY(-10px) rotate(3deg);
+    }
+  }
+
+  .animate-zumi-bob {
+    animation: zumi-bob 2.4s ease-in-out infinite;
+  }
+
+  @keyframes float-soft {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-8px);
+    }
+  }
+
+  .animate-float-soft {
+    animation: float-soft 3.4s ease-in-out infinite;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
